@@ -64,8 +64,9 @@ function BingoCellComponent({
         </>
       ) : (
         <span className="absolute inset-0 flex flex-col items-center justify-center gap-1 p-1">
-          <CameraIcon className="h-4 w-4 shrink-0 sm:h-7 sm:w-7" />
-          <span className="text-center text-[10px] font-semibold leading-tight sm:text-sm">
+          {/* Hidden on phones to leave room for long prompts. */}
+          <CameraIcon className="hidden h-7 w-7 shrink-0 sm:block" />
+          <span className="text-center text-[9px] font-semibold leading-[1.15] min-[360px]:text-[10px] sm:text-sm sm:leading-tight">
             {prompt}
           </span>
         </span>

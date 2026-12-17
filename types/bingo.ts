@@ -4,22 +4,22 @@ export const STORAGE_KEY = "human-bingo:board:v1";
 
 /** One per square, in row order. Keep exactly CELL_COUNT entries. */
 export const PROMPTS: readonly string[] = [
-  "Has a pet",
-  "Enjoys cooking",
-  "Plays a sport",
-  "Has worked here more than 2 years",
-  "Has a spouse / partner",
-  "Joined the company this year",
-  "FREE - take a selfie",
+  "Lives outside the Big Three cities of Cebu",
+  "Doesn't have an iPhone",
   "Wears glasses",
-  "Loves coffee",
-  "Noisy workmate",
-  "Enjoys reading books, novels, manga, etc.",
+  "Has a pet",
+  "Duathlete",
+  "Is the youngest child",
+  "You and this person share the same music taste",
+  "Left-handed",
   "Has a tattoo",
-  "Has a sweet tooth",
-  "Has a driver's license",
-  "Enjoys online shopping",
-  "Has traveled outside the country",
+  "Has a partner",
+  "Has been in Kyocera for more than 2 years",
+  "Has a gay/lesbian sibling",
+  "Has travelled to more than 3 countries",
+  "Same birth month as you",
+  "First job is Kyocera",
+  "Watched/read the Dune trilogy",
 ];
 
 export interface BingoPhoto {

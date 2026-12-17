@@ -45,6 +45,7 @@ components/
   CompletionModal.tsx   Celebration, confetti, download
   PhotoModal.tsx        View, retake or replace a selfie
   Modal.tsx             Accessible dialog base
+  InAppBrowserNotice.tsx  Warning inside Messenger, Facebook, Instagram, Viber
   Icons.tsx             Inline SVG icons
 hooks/
   useLocalStorage.ts    Validated, persistent state
@@ -61,7 +62,10 @@ types/
   in-page permission prompt. `capture="user"` asks for the front camera, but the
   phone decides. Desktop browsers show a file picker instead.
 - **In-app browsers:** links opened inside apps such as Instagram or Facebook
-  may block the camera or downloads. Ask players to use Safari or Chrome.
+  may block the camera or downloads. The page detects them and asks players
+  to open it in Chrome (Android, with a one-tap button) or Safari (iPhone, with
+  instructions and a Copy link button). Detection relies on the app's user
+  agent, so a new or unusual app may not be recognised.
 - **Storage:** a board belongs to one browser on one device. Private tabs and
   clearing site data erase it. A full board takes roughly 1 MB.
 - **iPhone downloads:** Safari saves the PNG to the Files app, under Downloads.
